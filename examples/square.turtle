@@ -1,0 +1,5 @@
+# Four 100-unit sides. Total travel 400, net displacement 0.
+REPEAT 4 {
+    FORWARD 100
+    LEFT 90
+}

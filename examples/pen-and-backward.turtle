@@ -1,0 +1,10 @@
+# Total travel 130. Final position (30, 40). Net displacement 50.
+PENUP
+FORWARD 50
+PENDOWN
+BACKWARD 20
+LEFT 90
+FORWARD 40
+RIGHT 90
+FORWARD 10
+BACKWARD 10

@@ -1,0 +1,22 @@
+# Build output
+build/
+build-*/
+cmake-build-*/
+out/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+
+# Runtime files
+*.tmp
+*.bak
+solid_test_data.txt
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

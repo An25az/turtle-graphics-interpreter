@@ -1,0 +1,10 @@
+# Twelve diamonds sharing a vertex, with nested REPEAT blocks.
+REPEAT 12 {
+    REPEAT 2 {
+        FORWARD 65
+        LEFT 60
+        FORWARD 65
+        LEFT 120
+    }
+    LEFT 30
+}

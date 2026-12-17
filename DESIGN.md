@@ -1,0 +1,7 @@
+I split the project up so each part has one main job. The parser reads the turtle file, skips comments and spaces, and builds a tree of commands.
+It keeps track of the line and column so an error can point to the right spot. A REPEAT keeps its commands together in the tree, and the visitors go through that same group each time the loop runs.
+The stepping visitor saves the starting state and then saves the turtle’s position, heading, pen state, and visible lines after each command. The saved states share the drawing history so I don’t have to copy the whole drawing at every step.
+The distance visitor uses the same tree to add up the length of each move and figure out how far the turtle ended up from where it started. That’s why the square has 400 units of travel and zero net displacement.
+The turtle uses sine and cosine to update its position, and the canvas flips the y coordinate because screen coordinates go down. I kept SDL2 in the window and canvas code so the parser, turtle, and visitors can work on their own. 
+The visitor setup makes it easy to add another operation, like counting commands, but adding a new command type means updating both visitors. 
+For testing, I used a MockTurtle that moves, turns, and saves its state just like the drawing turtle, with the drawing step left empty. The three CTest tests passed on Windows. They cover the interpreter and saved states, drawing and rewinding in SDL2 without opening a window, and checking the square summary and missing file error from the command line.
